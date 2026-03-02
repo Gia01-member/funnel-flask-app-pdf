@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: funnel-flask-app
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn wsgi:app
+    autoDeploy: true
